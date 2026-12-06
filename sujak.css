@@ -16,3 +16,11 @@ grav{
   height: 200px;
   color: black;
 }
+graditude{
+  padding:200px;
+  flex-wrap:nowrap;
+  display: flex;
+  broder-radius: 20px;
+  background-image: url(");
+    
+}
