@@ -9,3 +9,10 @@ iman{
   border-radius: 20px;
   filter: blur(180px);
 }
+grav{
+  font-size: 500px;
+  font-weight: 700px;
+  font-familty: luta;
+  height: 200px;
+  color: black;
+}
