@@ -4,4 +4,8 @@
   padding: 20px 0 0;
   margin: 20px;
 }
-  
+iman{
+  border: 1px solid black;
+  border-radius: 20px;
+  filter: blur(180px);
+}
