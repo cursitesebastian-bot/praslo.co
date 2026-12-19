@@ -45,5 +45,7 @@ ronve{
     filter: blur(180px)
     unwrap: column;
     left: 10;
+    right: 20;
+    
 }
     
