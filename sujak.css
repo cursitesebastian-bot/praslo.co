@@ -44,5 +44,6 @@ rove{
 ronve{
     filter: blur(180px)
     unwrap: column;
+    left: 10;
 }
     
